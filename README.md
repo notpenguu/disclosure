@@ -1,5 +1,6 @@
 # disclosure
-The cybersecurity content is provided strictly for educational, defensive, and ethical purposes. My goal is to teach cybersecurity concepts, programming, system administration, secure development, vulnerability awareness, and responsible security research.
+
+> The cybersecurity content is provided strictly for educational, defensive, and ethical purposes. My goal is to teach cybersecurity concepts, programming, system administration, secure development, vulnerability awareness, and responsible security research.
 Any demonstrations, tools, scripts, walkthroughs, or techniques shown are intended to be used only in lawful environments, including systems you personally own, systems you are explicitly authorized to test, local virtual machines, private labs, intentionally vulnerable machines, CTF platforms, bug bounty programs within scope, or other approved training environments.
 I do not encourage, authorize, assist, or condone unauthorized access, hacking, exploitation, credential theft, malware deployment, data theft, denial-of-service activity, evasion, persistence, phishing, social engineering, or any activity that violates applicable law, terms of service, or the rights of others.
 You are solely responsible for how you use the information presented here. Do not scan, test, attack, exploit, or access any system, network, account, application, or device unless you have clear permission to do so. “Educational purposes” is not a defense for illegal activity.
